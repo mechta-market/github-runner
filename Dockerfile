@@ -1,6 +1,6 @@
 FROM ghcr.io/actions/actions-runner:latest
 
-ARG GO_VERSION=1.27.3
+ARG GO_VERSION=1.27.5
 ARG NODE_VERSIONS="22 24 20"
 ARG COMPOSE_VERSION=5.6.1
 
